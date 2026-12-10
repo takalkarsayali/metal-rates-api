@@ -1,6 +1,6 @@
 {
-    "business_date": "2026-12-08",
-    "generated_at": "2026-12-09T20:41:28.255128+05:30",
+    "business_date": "2026-12-09",
+    "generated_at": "2026-12-10T22:34:39.854532+05:30",
     "timezone": "Asia/Kolkata",
     "status": "success",
     "rates": [
@@ -8,127 +8,127 @@
             "metal": "GOLD",
             "source": "LBMA",
             "session": "AM",
-            "price": 3782.5,
+            "price": 3773.35,
             "currency": "USD",
             "unit": "troy_ounce",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "PLATINUM",
             "source": "LBMA",
             "session": "AM",
-            "price": 1368.8,
+            "price": 1353.7,
             "currency": "USD",
             "unit": "troy_ounce",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "PALLADIUM",
             "source": "LBMA",
             "session": "AM",
-            "price": 950.55,
+            "price": 942.7,
             "currency": "USD",
             "unit": "troy_ounce",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "GOLD",
             "source": "LBMA",
             "session": "PM",
-            "price": 3787.35,
+            "price": 3791.4,
             "currency": "USD",
             "unit": "troy_ounce",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "PLATINUM",
             "source": "LBMA",
             "session": "PM",
-            "price": 1355.4,
+            "price": 1361.4,
             "currency": "USD",
             "unit": "troy_ounce",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "PALLADIUM",
             "source": "LBMA",
             "session": "PM",
-            "price": 950.0,
+            "price": 939.5,
             "currency": "USD",
             "unit": "troy_ounce",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "SILVER",
             "source": "LBMA",
             "session": "PM",
-            "price": 45.68,
+            "price": 45.22,
             "currency": "USD",
             "unit": "troy_ounce",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "RHODIUM",
             "source": "JM",
             "session": "AM",
-            "price": 8750.0,
+            "price": 8700.0,
             "currency": "USD",
             "unit": "troy_ounce",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "IRIDIUM",
             "source": "JM",
             "session": "AM",
-            "price": 9950.0,
+            "price": 9900.0,
             "currency": "USD",
             "unit": "troy_ounce",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "RUTHENIUM",
             "source": "JM",
             "session": "AM",
-            "price": 1650.0,
+            "price": 1600.0,
             "currency": "USD",
             "unit": "troy_ounce",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "SILVER999_AM",
             "source": "IBJA",
             "session": "AM",
-            "price": 157600.0,
+            "price": 154734.0,
             "currency": "INR",
             "unit": "kg",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "SILVER999_PM",
             "source": "IBJA",
             "session": "PM",
-            "price": 157250.0,
+            "price": 155650.0,
             "currency": "INR",
             "unit": "kg",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "USD_INR",
             "source": "RBI",
             "session": "DAILY",
-            "price": 92.554,
+            "price": 92.4109,
             "currency": "INR",
             "unit": "per_currency_unit",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         },
         {
             "metal": "EUR_INR",
             "source": "RBI",
             "session": "DAILY",
-            "price": 100.6158,
+            "price": 100.3869,
             "currency": "INR",
             "unit": "per_currency_unit",
-            "rate_date": "2026-12-08"
+            "rate_date": "2026-12-09"
         }
     ]
 }
