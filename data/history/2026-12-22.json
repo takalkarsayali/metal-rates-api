@@ -1,0 +1,134 @@
+{
+    "business_date": "2026-12-22",
+    "generated_at": "2026-12-23T14:27:15.305074+05:30",
+    "timezone": "Asia/Kolkata",
+    "status": "success",
+    "rates": [
+        {
+            "metal": "GOLD",
+            "source": "LBMA",
+            "session": "AM",
+            "price": 3585.9,
+            "currency": "USD",
+            "unit": "troy_ounce",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "PLATINUM",
+            "source": "LBMA",
+            "session": "AM",
+            "price": 1309.85,
+            "currency": "USD",
+            "unit": "troy_ounce",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "PALLADIUM",
+            "source": "LBMA",
+            "session": "AM",
+            "price": 909.1,
+            "currency": "USD",
+            "unit": "troy_ounce",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "GOLD",
+            "source": "LBMA",
+            "session": "PM",
+            "price": 3607.6,
+            "currency": "USD",
+            "unit": "troy_ounce",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "PLATINUM",
+            "source": "LBMA",
+            "session": "PM",
+            "price": 1303.25,
+            "currency": "USD",
+            "unit": "troy_ounce",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "PALLADIUM",
+            "source": "LBMA",
+            "session": "PM",
+            "price": 905.15,
+            "currency": "USD",
+            "unit": "troy_ounce",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "SILVER",
+            "source": "LBMA",
+            "session": "PM",
+            "price": 41.03,
+            "currency": "USD",
+            "unit": "troy_ounce",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "RHODIUM",
+            "source": "JM",
+            "session": "AM",
+            "price": 8675.0,
+            "currency": "USD",
+            "unit": "troy_ounce",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "IRIDIUM",
+            "source": "JM",
+            "session": "AM",
+            "price": 9750.0,
+            "currency": "USD",
+            "unit": "troy_ounce",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "RUTHENIUM",
+            "source": "JM",
+            "session": "AM",
+            "price": 1600.0,
+            "currency": "USD",
+            "unit": "troy_ounce",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "SILVER999_AM",
+            "source": "IBJA",
+            "session": "AM",
+            "price": 145200.0,
+            "currency": "INR",
+            "unit": "kg",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "SILVER999_PM",
+            "source": "IBJA",
+            "session": "PM",
+            "price": 143680.0,
+            "currency": "INR",
+            "unit": "kg",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "USD_INR",
+            "source": "RBI",
+            "session": "DAILY",
+            "price": 92.6505,
+            "currency": "INR",
+            "unit": "per_currency_unit",
+            "rate_date": "2026-12-22"
+        },
+        {
+            "metal": "EUR_INR",
+            "source": "RBI",
+            "session": "DAILY",
+            "price": 98.9313,
+            "currency": "INR",
+            "unit": "per_currency_unit",
+            "rate_date": "2026-12-22"
+        }
+    ]
+}
